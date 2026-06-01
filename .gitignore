@@ -1,0 +1,5 @@
+.env
+app.py
+.venv/*
+__pycache__/*
+static/whisper-small
