@@ -17,7 +17,7 @@ app = FastAPI(lifespan=lifespan.lifespan)
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["https://talko-frontend.vercel.app/", "https://talko-frontend.vercel.app/"],
+    allow_origins=["https://talko-frontend.vercel.app", "https://talko-frontend.vercel.app"],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
